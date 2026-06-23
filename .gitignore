@@ -5,6 +5,7 @@ __pycache__/
 plots/
 saved_data/
 logs/
+datasets/
 
 *.pkl
 *.log
