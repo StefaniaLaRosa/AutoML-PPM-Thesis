@@ -1,0 +1,11 @@
+numpy<2.0
+pandas
+matplotlib
+matplotlib-inline
+ipykernel
+enc4ppm
+pycaret
+nltk
+seaborn
+flaml[automl]
+shap
